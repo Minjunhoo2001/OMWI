@@ -1,0 +1,2 @@
+K,alpha,gamma,n_inner_folds,mean_auc,auc_sd,auc_se,within_budget,best_inner_auc,acceptable_inner_auc,auc_loss_budget,n_eligible,selection_rule
+80,0.1,0.025,5,0.830520657649289,0.0162975065683881,0.00728846651013301,TRUE,0.837145765835165,0.817145765835165,0.02,28,inner_auc_loss_budget_then_min_panel_K

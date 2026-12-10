@@ -1,0 +1,1078 @@
+sample_id,study_name,disease,body_site,Set,system,group,supplement_dis,age,age_category,gender,country,Stage,Disease activity,site_normalized,age_num,age_category_clean,system_use,group_norm
+ERR7017391,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017392,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017393,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017394,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017395,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017397,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017398,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017399,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017400,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017401,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017402,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017403,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+ERR7017404,ArmstrongA_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,United States,,,saliva,,adult,Healthy,control
+SRR5892193,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892194,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892196,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892197,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892198,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892199,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892201,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892202,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892203,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892206,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,Denmark,,,saliva,,adult,Oral Disease,periodontitis
+SRR5892208,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892209,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892210,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892211,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892212,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892213,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892214,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892215,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892216,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892217,BelstromD_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,Denmark,,,saliva,,adult,Healthy,control
+SRR5892231,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892232,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892233,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892234,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892235,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892236,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892237,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892238,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892239,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+SRR5892240,BelstromD_2017,disease,Saliva,Oral_proxy,Oral Disease,Dental caries,,,adult,,Denmark,,,saliva,,adult,Oral Disease,dental caries
+ERR4031680,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031682,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031683,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031686,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031687,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031689,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031691,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031692,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031693,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Overweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,overweight
+ERR4031695,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031699,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031700,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031701,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Overweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,overweight
+ERR4031703,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031706,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031709,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031711,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031712,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031713,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031714,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Obesity,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,obesity
+ERR4031715,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031720,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031722,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031724,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031725,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031726,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031728,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031729,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031730,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031731,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031732,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031734,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031735,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031736,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Overweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,overweight
+ERR4031737,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Underweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,underweight
+ERR4031738,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031739,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031740,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031741,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031743,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031745,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031748,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031750,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031752,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031753,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031756,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031757,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031758,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031759,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031761,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Obesity,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,obesity
+ERR4031762,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031763,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031765,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Obesity,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,obesity
+ERR4031769,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031771,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031774,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031775,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Rheumatic disease,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,rheumatic disease
+ERR4031777,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031780,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031781,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031784,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031790,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031792,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Underweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,underweight
+ERR4031793,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031794,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Overweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,overweight
+ERR4031797,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031798,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031800,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031801,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031804,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031808,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031813,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031818,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031819,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Overweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,overweight
+ERR4031822,BostanciN_2021,disease,Saliva,Oral_proxy,Immune Disease,Allergies,,,adult,Female,Denmark,,,saliva,,adult,Immune Disease,allergies
+ERR4031825,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR4031826,BostanciN_2021,disease,Saliva,Oral_proxy,BMI Group,Underweight,,,adult,Female,Denmark,,,saliva,,adult,BMI Group,underweight
+ERR4031830,BostanciN_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Denmark,,,saliva,,adult,Healthy,control
+ERR3827177,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827186,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827193,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827194,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827195,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827201,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827202,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827203,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827218,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827219,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827225,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827227,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827250,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827251,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827257,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827258,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827259,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827265,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827267,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827273,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827274,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827275,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827289,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827290,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827299,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827305,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827315,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827321,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827322,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827329,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827330,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827179,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827185,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827187,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827209,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827210,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827211,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827217,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827233,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827234,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827235,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827243,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827249,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827281,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827282,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827283,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827291,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827297,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,saliva,,adult,Healthy,control
+ERR3827298,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827306,CaselliE_2020,healthy,Oral rinse,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,oral rinse,,adult,Healthy,control
+ERR3827307,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,tongue,,adult,Healthy,control
+ERR3827313,CaselliE_2020,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Italy,,,saliva,,adult,Healthy,control
+ERR3827323,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+ERR3827331,CaselliE_2020,healthy,Tongue,Oral_proxy,Healthy,Control,,,adult,Male,Italy,,,tongue,,adult,Healthy,control
+CRR024259,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,39.0,adult,Male,China,,,tongue,39.0,adult,Digestive Disease,superficial gastritis
+CRR024261,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,50.0,adult,Female,China,,,tongue,50.0,adult,Digestive Disease,superficial gastritis
+CRR024262,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,30.0,adult,Female,China,,,tongue,30.0,adult,Digestive Disease,superficial gastritis
+CRR024264,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,41.0,adult,Male,China,,,tongue,41.0,adult,Digestive Disease,atrophic gastritis
+CRR024265,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,35.0,adult,Male,China,,,tongue,35.0,adult,Digestive Disease,superficial gastritis
+CRR024266,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,54.0,adult,Female,China,,,tongue,54.0,adult,Digestive Disease,superficial gastritis
+CRR024267,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,58.0,adult,Female,China,,,tongue,58.0,adult,Digestive Disease,superficial gastritis
+CRR024268,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,25.0,adult,Female,China,,,tongue,25.0,adult,Digestive Disease,superficial gastritis
+CRR024269,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,69.0,adult,Male,China,,,tongue,69.0,adult,Digestive Disease,superficial gastritis
+CRR024275,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,49.0,adult,Female,China,,,tongue,49.0,adult,Digestive Disease,superficial gastritis
+CRR024276,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,36.0,adult,Male,China,,,tongue,36.0,adult,Digestive Disease,superficial gastritis
+CRR024277,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,33.0,adult,Female,China,,,tongue,33.0,adult,Digestive Disease,superficial gastritis
+CRR024278,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,46.0,adult,Female,China,,,tongue,46.0,adult,Digestive Disease,superficial gastritis
+CRR024279,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,55.0,adult,Female,China,,,tongue,55.0,adult,Healthy,control
+CRR024280,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,60.0,adult,Male,China,,,tongue,60.0,adult,Healthy,control
+CRR024281,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,64.0,adult,Female,China,,,tongue,64.0,adult,BMI Group,overweight
+CRR024282,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,45.0,adult,Female,China,,,tongue,45.0,adult,Healthy,control
+CRR024283,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,36.0,adult,Female,China,,,tongue,36.0,adult,Healthy,control
+CRR024284,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,46.0,adult,Female,China,,,tongue,46.0,adult,BMI Group,overweight
+CRR024285,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,55.0,adult,Male,China,,,tongue,55.0,adult,Healthy,control
+CRR024286,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,46.0,adult,Female,China,,,tongue,46.0,adult,Healthy,control
+CRR024287,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,42.0,adult,Female,China,,,tongue,42.0,adult,Healthy,control
+CRR024288,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,69.0,adult,Male,China,,,tongue,69.0,adult,Healthy,control
+CRR024289,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,48.0,adult,Male,China,,,tongue,48.0,adult,Healthy,control
+CRR024290,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,56.0,adult,Male,China,,,tongue,56.0,adult,Healthy,control
+CRR024291,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,66.0,adult,Male,China,,,tongue,66.0,adult,BMI Group,overweight
+CRR024292,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,65.0,adult,Female,China,,,tongue,65.0,adult,Healthy,control
+CRR024293,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,66.0,adult,Male,China,,,tongue,66.0,adult,Healthy,control
+CRR024294,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,57.0,adult,Female,China,,,tongue,57.0,adult,Healthy,control
+CRR024295,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,43.0,adult,Male,China,,,tongue,43.0,adult,BMI Group,overweight
+CRR024296,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,67.0,adult,Male,China,,,tongue,67.0,adult,BMI Group,overweight
+CRR024297,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,33.0,adult,Male,China,,,tongue,33.0,adult,BMI Group,overweight
+CRR024298,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,42.0,adult,Female,China,,,tongue,42.0,adult,Healthy,control
+CRR024299,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,41.0,adult,Male,China,,,tongue,41.0,adult,BMI Group,overweight
+CRR024300,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Obesity,,42.0,adult,Male,China,,,tongue,42.0,adult,BMI Group,obesity
+CRR024301,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,67.0,adult,Female,China,,,tongue,67.0,adult,Healthy,control
+CRR024302,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,47.0,adult,Male,China,,,tongue,47.0,adult,Healthy,control
+CRR024303,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,50.0,adult,Female,China,,,tongue,50.0,adult,Healthy,control
+CRR024304,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,58.0,adult,Female,China,,,tongue,58.0,adult,Healthy,control
+CRR024305,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,32.0,adult,Female,China,,,tongue,32.0,adult,Healthy,control
+CRR024306,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,35.0,adult,Female,China,,,tongue,35.0,adult,Healthy,control
+CRR024307,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,67.0,adult,Male,China,,,tongue,67.0,adult,Healthy,control
+CRR024308,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,33.0,adult,Male,China,,,tongue,33.0,adult,Healthy,control
+CRR024309,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,75.0,adult,Female,China,,,tongue,75.0,adult,Healthy,control
+CRR024310,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,48.0,adult,Female,China,,,tongue,48.0,adult,Healthy,control
+CRR024311,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,41.0,adult,Female,China,,,tongue,41.0,adult,Healthy,control
+CRR024312,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Overweight,,56.0,adult,Female,China,,,tongue,56.0,adult,BMI Group,overweight
+CRR024313,CuiJ_2019,disease,Tongue,Oral_proxy,BMI Group,Underweight,,25.0,adult,Female,China,,,tongue,25.0,adult,BMI Group,underweight
+CRR024314,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,34.0,adult,Male,China,,,tongue,34.0,adult,Healthy,control
+CRR024315,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,38.0,adult,Female,China,,,tongue,38.0,adult,Healthy,control
+CRR024316,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,47.0,adult,Female,China,,,tongue,47.0,adult,Healthy,control
+CRR024341,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,59.0,adult,Male,China,,,tongue,59.0,adult,Digestive Disease,intestinal metaplasia
+CRR024342,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,21.0,adult,Male,China,,,tongue,21.0,adult,Digestive Disease,intestinal metaplasia
+CRR024343,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,70.0,adult,Female,China,,,tongue,70.0,adult,Digestive Disease,intestinal metaplasia
+CRR024344,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,70.0,adult,Male,China,,,tongue,70.0,adult,Digestive Disease,superficial gastritis
+CRR024345,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,37.0,adult,Female,China,,,tongue,37.0,adult,Digestive Disease,atrophic gastritis
+CRR024346,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,31.0,adult,Female,China,,,tongue,31.0,adult,Digestive Disease,atrophic gastritis
+CRR024348,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,60.0,adult,Female,China,,,tongue,60.0,adult,Digestive Disease,superficial gastritis
+CRR024349,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,74.0,adult,Female,China,,,tongue,74.0,adult,Digestive Disease,intestinal metaplasia
+CRR024351,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,34.0,adult,Female,China,,,tongue,34.0,adult,Digestive Disease,intestinal metaplasia
+CRR024352,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,66.0,adult,Female,China,,,tongue,66.0,adult,Digestive Disease,superficial gastritis
+CRR024353,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,58.0,adult,Female,China,,,tongue,58.0,adult,Digestive Disease,superficial gastritis
+CRR024354,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,58.0,adult,Male,China,,,tongue,58.0,adult,Digestive Disease,intestinal metaplasia
+CRR024356,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,45.0,adult,Female,China,,,tongue,45.0,adult,Digestive Disease,superficial gastritis
+CRR024357,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,39.0,adult,Female,China,,,tongue,39.0,adult,Digestive Disease,superficial gastritis
+CRR024358,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,53.0,adult,Male,China,,,tongue,53.0,adult,Digestive Disease,superficial gastritis
+CRR024359,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,51.0,adult,Female,China,,,tongue,51.0,adult,Digestive Disease,superficial gastritis
+CRR024360,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,56.0,adult,Male,China,,,tongue,56.0,adult,Digestive Disease,intestinal metaplasia
+CRR024361,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,57.0,adult,Male,China,,,tongue,57.0,adult,Digestive Disease,intestinal metaplasia
+CRR024362,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,67.0,adult,Male,China,,,tongue,67.0,adult,Digestive Disease,superficial gastritis
+CRR024363,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,47.0,adult,Female,China,,,tongue,47.0,adult,Digestive Disease,atrophic gastritis
+CRR024365,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,61.0,adult,Female,China,,,tongue,61.0,adult,Digestive Disease,atrophic gastritis
+CRR024366,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,48.0,adult,Male,China,,,tongue,48.0,adult,Digestive Disease,superficial gastritis
+CRR024367,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,30.0,adult,Male,China,,,tongue,30.0,adult,Digestive Disease,superficial gastritis
+CRR024368,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,56.0,adult,Female,China,,,tongue,56.0,adult,Digestive Disease,atrophic gastritis
+CRR024369,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,59.0,adult,Female,China,,,tongue,59.0,adult,Digestive Disease,intestinal metaplasia
+CRR024371,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,36.0,adult,Female,China,,,tongue,36.0,adult,Digestive Disease,intestinal metaplasia
+CRR024372,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,57.0,adult,Male,China,,,tongue,57.0,adult,Digestive Disease,atrophic gastritis
+CRR024373,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,48.0,adult,Female,China,,,tongue,48.0,adult,Digestive Disease,superficial gastritis
+CRR024374,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,60.0,adult,Female,China,,,tongue,60.0,adult,Digestive Disease,superficial gastritis
+CRR024375,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,25.0,adult,Male,China,,,tongue,25.0,adult,Digestive Disease,superficial gastritis
+CRR024376,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,25.0,adult,Male,China,,,tongue,25.0,adult,Digestive Disease,superficial gastritis
+CRR024377,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,25.0,adult,Female,China,,,tongue,25.0,adult,Digestive Disease,intestinal metaplasia
+CRR024379,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,24.0,adult,Male,China,,,tongue,24.0,adult,Digestive Disease,superficial gastritis
+CRR024380,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,21.0,adult,Female,China,,,tongue,21.0,adult,Digestive Disease,intestinal metaplasia
+CRR024381,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,25.0,adult,Male,China,,,tongue,25.0,adult,Digestive Disease,intestinal metaplasia
+CRR024382,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,27.0,adult,Female,China,,,tongue,27.0,adult,Digestive Disease,superficial gastritis
+CRR024383,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,26.0,adult,Female,China,,,tongue,26.0,adult,Digestive Disease,superficial gastritis
+CRR024384,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,24.0,adult,Female,China,,,tongue,24.0,adult,Digestive Disease,superficial gastritis
+CRR024386,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,24.0,adult,Male,China,,,tongue,24.0,adult,Digestive Disease,atrophic gastritis
+CRR024387,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,74.0,adult,Female,China,,,tongue,74.0,adult,Digestive Disease,intestinal metaplasia
+CRR024388,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,22.0,adult,Female,China,,,tongue,22.0,adult,Digestive Disease,superficial gastritis
+CRR024389,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,34.0,adult,Female,China,,,tongue,34.0,adult,Digestive Disease,intestinal metaplasia
+CRR024390,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,66.0,adult,Female,China,,,tongue,66.0,adult,Digestive Disease,intestinal metaplasia
+CRR024391,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,58.0,adult,Female,China,,,tongue,58.0,adult,Digestive Disease,superficial gastritis
+CRR024392,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,58.0,adult,Male,China,,,tongue,58.0,adult,Digestive Disease,superficial gastritis
+CRR024393,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,46.0,adult,Male,China,,,tongue,46.0,adult,Digestive Disease,superficial gastritis
+CRR024394,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,45.0,adult,Female,China,,,tongue,45.0,adult,Digestive Disease,superficial gastritis
+CRR024395,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,39.0,adult,Female,China,,,tongue,39.0,adult,Digestive Disease,superficial gastritis
+CRR024396,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,53.0,adult,Male,China,,,tongue,53.0,adult,Digestive Disease,intestinal metaplasia
+CRR024397,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,51.0,adult,Female,China,,,tongue,51.0,adult,Digestive Disease,intestinal metaplasia
+CRR024398,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,56.0,adult,Male,China,,,tongue,56.0,adult,Digestive Disease,intestinal metaplasia
+CRR024399,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,57.0,adult,Male,China,,,tongue,57.0,adult,Digestive Disease,intestinal metaplasia
+CRR024400,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,67.0,adult,Male,China,,,tongue,67.0,adult,Digestive Disease,superficial gastritis
+CRR024401,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,47.0,adult,Female,China,,,tongue,47.0,adult,Digestive Disease,atrophic gastritis
+CRR024402,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,30.0,adult,Male,China,,,tongue,30.0,adult,Digestive Disease,superficial gastritis
+CRR024403,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,61.0,adult,Female,China,,,tongue,61.0,adult,Digestive Disease,atrophic gastritis
+CRR024404,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,48.0,adult,Male,China,,,tongue,48.0,adult,Digestive Disease,superficial gastritis
+CRR024405,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,30.0,adult,Male,China,,,tongue,30.0,adult,Digestive Disease,superficial gastritis
+CRR024406,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Atrophic Gastritis,,56.0,adult,Female,China,,,tongue,56.0,adult,Digestive Disease,atrophic gastritis
+CRR024407,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,59.0,adult,Female,China,,,tongue,59.0,adult,Digestive Disease,intestinal metaplasia
+CRR024408,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,73.0,adult,Male,China,,,tongue,73.0,adult,Digestive Disease,superficial gastritis
+CRR024409,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,36.0,adult,Female,China,,,tongue,36.0,adult,Digestive Disease,superficial gastritis
+CRR024411,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,57.0,adult,Male,China,,,tongue,57.0,adult,Digestive Disease,intestinal metaplasia
+CRR024412,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Superficial Gastritis,,48.0,adult,Female,China,,,tongue,48.0,adult,Digestive Disease,superficial gastritis
+CRR024413,CuiJ_2019,disease,Tongue,Oral_proxy,Digestive Disease,Intestinal Metaplasia,,60.0,adult,Female,China,,,tongue,60.0,adult,Digestive Disease,intestinal metaplasia
+CRR024414,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,25.0,adult,Male,China,,,tongue,25.0,adult,Healthy,control
+CRR024415,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,25.0,adult,Male,China,,,tongue,25.0,adult,Healthy,control
+CRR024416,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,25.0,adult,Female,China,,,tongue,25.0,adult,Healthy,control
+CRR024417,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,23.0,adult,Male,China,,,tongue,23.0,adult,Healthy,control
+CRR024418,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,24.0,adult,Male,China,,,tongue,24.0,adult,Healthy,control
+CRR024419,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,21.0,adult,Female,China,,,tongue,21.0,adult,Healthy,control
+CRR024420,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,25.0,adult,Male,China,,,tongue,25.0,adult,Healthy,control
+CRR024421,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,27.0,adult,Female,China,,,tongue,27.0,adult,Healthy,control
+CRR024422,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,26.0,adult,Female,China,,,tongue,26.0,adult,Healthy,control
+CRR024423,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,24.0,adult,Female,China,,,tongue,24.0,adult,Healthy,control
+CRR024424,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,28.0,adult,Male,China,,,tongue,28.0,adult,Healthy,control
+CRR024425,CuiJ_2019,healthy,Tongue,Oral_proxy,Healthy,Control,,24.0,adult,Male,China,,,tongue,24.0,adult,Healthy,control
+SRR15839759,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839760,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839761,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839755,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839756,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839757,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839762,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839763,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839765,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839766,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839767,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839768,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839769,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839770,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839771,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839772,JiangQ_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15839773,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839774,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839775,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839776,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+SRR15839777,JiangQ_2021,disease,Saliva,Oral_proxy,Oral Disease,Adenoid Cystic Carcinoma,,,adult,,China,,,saliva,,adult,Oral Disease,adenoid cystic carcinoma
+ERR9295372,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,62.0,adult,Male,Spain,4.0,,saliva,62.0,adult,Digestive Disease,pancreatic cancer
+ERR9295375,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Periodontitis; Hypertension; Allergic rhinitis history; Receding gums,54.0,adult,Male,Spain,2.0,,saliva,54.0,adult,Digestive Disease,pancreatic cancer
+ERR9295381,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Periodontitis; Acid regurgitation history; Heartburn history; Allergic rhinitis history; Receding gums,66.0,adult,Male,Spain,3.0,,saliva,66.0,adult,Digestive Disease,pancreatic cancer
+ERR9295382,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Diabetes; Hypertension,82.0,adult,Male,Spain,2.0,,saliva,82.0,adult,Digestive Disease,pancreatic cancer
+ERR9295384,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Chronic pancreatitis; Hypertension,60.0,adult,Male,Spain,2.0,,saliva,60.0,adult,Digestive Disease,pancreatic cancer
+ERR9295387,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Periodontitis; Hypertension; Obesity (BMI ≥30 two years before recruitment),73.0,adult,Female,Spain,2.0,,saliva,73.0,adult,Digestive Disease,pancreatic cancer
+ERR9295390,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Hypertension,67.0,adult,Female,Spain,3.0,,saliva,67.0,adult,Digestive Disease,pancreatic cancer
+ERR9295393,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Hypertension; Obesity (BMI ≥30 two years before recruitment); Acid regurgitation history; Heartburn history; Receding gums,52.0,adult,Male,Spain,4.0,,saliva,52.0,adult,Digestive Disease,pancreatic cancer
+ERR9295399,KartalE_2022,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Rheumatoid arthritis; High cholesterol,72.0,adult,Female,Spain,,,saliva,72.0,adult,Oral Disease,periodontitis
+ERR9295401,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Diabetes,,67.0,adult,Male,Spain,,,saliva,67.0,adult,Metabolic Disease,diabetes
+ERR9295402,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,Receding gums,82.0,adult,Male,Spain,,,saliva,82.0,adult,Healthy,control
+ERR9295403,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,64.0,adult,Female,Spain,,,saliva,64.0,adult,Healthy,control
+ERR9295404,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,Acid regurgitation history; Heartburn history,63.0,adult,Male,Spain,,,saliva,63.0,adult,Healthy,control
+ERR9295406,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,High cholesterol; Allergic rhinitis history,61.0,adult,Male,Spain,,,saliva,61.0,adult,Metabolic Disease,hypertension
+ERR9295407,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,53.0,adult,Male,Spain,,,saliva,53.0,adult,Healthy,control
+ERR9295410,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,,68.0,adult,Female,Spain,,,saliva,68.0,adult,Metabolic Disease,hypertension
+ERR9295411,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,Acid regurgitation history; Heartburn history; Allergic rhinitis history,81.0,adult,Female,Spain,,,saliva,81.0,adult,Healthy,control
+ERR9295413,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,61.0,adult,Male,Spain,,,saliva,61.0,adult,Healthy,control
+ERR9295416,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,Acid regurgitation history; Heartburn history; Allergic rhinitis history,63.0,adult,Male,Spain,,,saliva,63.0,adult,Healthy,control
+ERR9295417,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,Allergic rhinitis history,63.0,adult,Male,Spain,,,saliva,63.0,adult,Healthy,control
+ERR9295418,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatitis,Diabetes; Hypertension,79.0,adult,Male,Spain,,,saliva,79.0,adult,Digestive Disease,pancreatitis
+ERR9295422,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatitis,Diabetes; Obesity (BMI ≥30 two years before recruitment),58.0,adult,Male,Spain,,,saliva,58.0,adult,Digestive Disease,pancreatitis
+ERR9295433,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Diabetes; Hypertension; High cholesterol; Obesity (BMI ≥30 two years before recruitment); Receding gums,81.0,adult,Female,Spain,1.0,,saliva,81.0,adult,Digestive Disease,pancreatic cancer
+ERR9295434,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,High cholesterol,86.0,adult,Male,Spain,2.0,,saliva,86.0,adult,Digestive Disease,pancreatic cancer
+ERR9295437,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Hypertension; High cholesterol; Acid regurgitation history; Heartburn history,85.0,adult,Male,Spain,1.0,,saliva,85.0,adult,Digestive Disease,pancreatic cancer
+ERR9295441,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Hypertension; High cholesterol; Acid regurgitation history,88.0,adult,Male,Spain,4.0,,saliva,88.0,adult,Digestive Disease,pancreatic cancer
+ERR9295442,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Acid regurgitation history; Heartburn history; Receding gums,79.0,adult,Female,Spain,2.0,,saliva,79.0,adult,Digestive Disease,pancreatic cancer
+ERR9295444,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Rheumatoid arthritis; Asthma; High cholesterol; Acid regurgitation history,49.0,adult,Male,Spain,3.0,,saliva,49.0,adult,Digestive Disease,pancreatic cancer
+ERR9295447,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,Periodontitis; Obesity (BMI ≥30 two years before recruitment),86.0,adult,Male,Spain,2.0,,saliva,86.0,adult,Digestive Disease,pancreatic cancer
+ERR9295448,KartalE_2022,disease,Saliva,Oral_proxy,Immune Disease,Rheumatoid arthritis,,88.0,adult,Female,Spain,,,saliva,88.0,adult,Immune Disease,rheumatoid arthritis
+ERR9295452,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,Obesity (BMI ≥30 two years before recruitment),79.0,adult,Female,Spain,,,saliva,79.0,adult,Metabolic Disease,hypertension
+ERR9295454,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,Obesity (BMI ≥30 two years before recruitment),77.0,adult,Female,Spain,,,saliva,77.0,adult,Metabolic Disease,hypertension
+ERR9295455,KartalE_2022,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Hypertension; High cholesterol; Receding gums,84.0,adult,Female,Spain,,,saliva,84.0,adult,Oral Disease,periodontitis
+ERR9295456,KartalE_2022,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Hypertension; High cholesterol; Receding gums,84.0,adult,Female,Spain,,,saliva,84.0,adult,Oral Disease,periodontitis
+ERR9295458,KartalE_2022,disease,Saliva,Oral_proxy,Immune Disease,Rheumatoid arthritis,Hypertension; Receding gums,62.0,adult,Female,Spain,,,saliva,62.0,adult,Immune Disease,rheumatoid arthritis
+ERR9295459,KartalE_2022,disease,Saliva,Oral_proxy,Immune Disease,Rheumatoid arthritis,Hypertension; Receding gums,62.0,adult,Female,Spain,,,saliva,62.0,adult,Immune Disease,rheumatoid arthritis
+ERR9295461,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,Acid regurgitation history; Allergic rhinitis history,81.0,adult,Male,Spain,,,saliva,81.0,adult,Metabolic Disease,hypertension
+ERR9295462,KartalE_2022,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Rheumatoid arthritis; Hypertension; High cholesterol; Receding gums,76.0,adult,Female,Spain,,,saliva,76.0,adult,Oral Disease,periodontitis
+ERR9295469,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,78.0,adult,Female,Spain,,,saliva,78.0,adult,Healthy,control
+ERR9295470,KartalE_2022,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Diabetes; Hypertension; Obesity (BMI ≥30 two years before recruitment),87.0,adult,Female,Spain,,,saliva,87.0,adult,Oral Disease,periodontitis
+ERR9295471,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,87.0,adult,Male,Spain,,,saliva,87.0,adult,Healthy,control
+ERR9295472,KartalE_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,87.0,adult,Male,Spain,,,saliva,87.0,adult,Healthy,control
+ERR9295473,KartalE_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Hypertension,Obesity (BMI ≥30 two years before recruitment),78.0,adult,Male,Spain,,,saliva,78.0,adult,Metabolic Disease,hypertension
+ERR9295474,KartalE_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatitis,Periodontitis; Rheumatoid arthritis; Hypertension; Acid regurgitation history; Heartburn history,77.0,adult,Female,Spain,,,saliva,77.0,adult,Digestive Disease,pancreatitis
+SRR23388424,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,62.0,adult,,China,,,saliva,62.0,adult,Healthy,control
+SRR23388425,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,34.0,adult,,China,,,saliva,34.0,adult,Healthy,control
+SRR23388426,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,33.0,adult,,China,,,saliva,33.0,adult,Healthy,control
+SRR23388427,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,25.0,adult,,China,,,saliva,25.0,adult,Healthy,control
+SRR23388428,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,27.0,adult,,China,,,saliva,27.0,adult,Healthy,control
+SRR23388437,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,26.0,adult,,China,,,saliva,26.0,adult,Healthy,control
+SRR23388448,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,,China,,,saliva,23.0,adult,Healthy,control
+SRR23388452,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,52.0,adult,,China,,,saliva,52.0,adult,Oral Disease,periodontitis
+SRR23388453,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,60.0,adult,,China,,,saliva,60.0,adult,Oral Disease,periodontitis
+SRR23388454,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,59.0,adult,,China,,,saliva,59.0,adult,Oral Disease,periodontitis
+SRR23388455,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,53.0,adult,,China,,,saliva,53.0,adult,Oral Disease,periodontitis
+SRR23388456,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,53.0,adult,,China,,,saliva,53.0,adult,Oral Disease,periodontitis
+SRR23388457,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,68.0,adult,,China,,,saliva,68.0,adult,Oral Disease,periodontitis
+SRR23388458,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,62.0,adult,,China,,,saliva,62.0,adult,Oral Disease,periodontitis
+SRR23388459,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,,China,,,saliva,23.0,adult,Healthy,control
+SRR23388460,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,61.0,adult,,China,,,saliva,61.0,adult,Oral Disease,periodontitis
+SRR23388461,Koohi-MoghadamM_2024,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,49.0,adult,,China,,,saliva,49.0,adult,Oral Disease,periodontitis
+SRR23388469,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,40.0,adult,,China,,,saliva,40.0,adult,Healthy,control
+SRR23388470,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,,China,,,saliva,22.0,adult,Healthy,control
+SRR23388471,Koohi-MoghadamM_2024,healthy,Saliva,Oral_proxy,Healthy,Control,,52.0,adult,,China,,,saliva,52.0,adult,Healthy,control
+SRR8114024,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,62.0,adult,Male,Luxembourg,,,saliva,62.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114012,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,37.0,adult,Female,Luxembourg,,,saliva,37.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114046,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,58.0,adult,Male,Luxembourg,,,saliva,58.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114054,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,30.0,adult,Male,Luxembourg,,,saliva,30.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114055,KunathBJ_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,58.0,adult,Female,Luxembourg,,,saliva,58.0,adult,Healthy,control
+SRR8114049,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,28.0,adult,Female,Luxembourg,,,saliva,28.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114058,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,19.0,adult,Female,Luxembourg,,,saliva,19.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114076,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,49.0,adult,Male,Luxembourg,,,saliva,49.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114083,KunathBJ_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,45.0,adult,Female,Luxembourg,,,saliva,45.0,adult,Healthy,control
+SRR8114078,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,37.0,adult,Female,Luxembourg,,,saliva,37.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114032,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 1 diabetes,,29.0,adult,Female,Luxembourg,,,saliva,29.0,adult,Metabolic Disease,type 1 diabetes
+SRR8114037,KunathBJ_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,57.0,adult,Male,Luxembourg,,,saliva,57.0,adult,Healthy,control
+SRR8114030,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,53.0,adult,Female,Luxembourg,,,saliva,53.0,adult,Metabolic Disease,type 2 diabetes
+SRR8114016,KunathBJ_2022,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,72.0,adult,Male,Luxembourg,,,saliva,72.0,adult,Metabolic Disease,type 2 diabetes
+ERR1474564,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474565,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474566,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474567,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474568,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474569,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474570,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474571,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474572,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474573,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474574,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474575,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474576,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474577,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474578,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474579,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474580,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474581,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474582,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474583,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474584,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474585,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+ERR1474586,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Philippines,,,saliva,,adult,Healthy,control
+ERR1474587,LassalleF_2017,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Philippines,,,saliva,,adult,Healthy,control
+SRR20564397,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564398,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564399,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564400,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564401,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564402,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564403,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564404,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564405,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564406,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564407,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564408,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564409,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564410,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564411,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564412,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564413,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564414,LiYJ_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR20564415,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR20564416,LiYJ_2023,disease,Saliva,Oral_proxy,Metabolic Disease,Type 2 diabetes,,,adult,,China,,,saliva,,adult,Metabolic Disease,type 2 diabetes
+SRR12730853,MatsukawaH_2021,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR12730854,MatsukawaH_2021,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR12730855,MatsukawaH_2021,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR12730856,MatsukawaH_2021,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR12730858,MatsukawaH_2021,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117446,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117447,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117448,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117449,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117450,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117451,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117452,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117453,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117454,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117455,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117456,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117457,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117458,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117459,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117460,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117461,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117462,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117463,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117464,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117465,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117466,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117467,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117468,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117469,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117470,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117471,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117472,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117473,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117474,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117475,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117476,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117477,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117478,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117479,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117480,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117481,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117482,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117483,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117484,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117485,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117486,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117487,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117488,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117489,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117490,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117491,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117492,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117493,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117494,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117495,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117496,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117497,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117498,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117499,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117500,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117501,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117502,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117503,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117504,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117505,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117506,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117507,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117508,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117509,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117510,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117511,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117512,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117513,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117514,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117515,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117516,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117517,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117518,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117519,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117520,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117521,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117522,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117523,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117524,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117525,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117526,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117527,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117528,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117529,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117530,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117531,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117532,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117533,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117534,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117535,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117536,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117537,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117538,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117539,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117540,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117541,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117542,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117543,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117544,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117545,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117546,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117547,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117548,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117549,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117550,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117551,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117553,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117554,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117555,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117556,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117557,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117558,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117559,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117560,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117561,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117562,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117563,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117564,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117565,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117566,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117567,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117568,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117569,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117570,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117571,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117572,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117573,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117574,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117575,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117576,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117577,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117578,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117579,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117580,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117581,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117582,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117583,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117584,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117585,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117586,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117587,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117588,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117589,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117590,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117591,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117592,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117593,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117594,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117595,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117596,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117597,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117598,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117599,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117600,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117601,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117602,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117603,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117604,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117605,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117606,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117607,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117608,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117609,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117610,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117611,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117612,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117613,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117614,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117615,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117616,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117617,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117618,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117619,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117620,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117621,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117622,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117623,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117624,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117625,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117626,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117627,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117628,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117629,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117630,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117631,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117632,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117633,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117634,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117635,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117636,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117637,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117638,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117639,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117640,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117641,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117642,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117643,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117644,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117645,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117646,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117647,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117648,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117649,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117650,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117651,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117652,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117653,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117654,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117655,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117656,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117657,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117658,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117659,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117660,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117661,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117662,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Female,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117663,NagataN_2022,disease,Saliva,Oral_proxy,Digestive Disease,Pancreatic cancer,,,adult,Male,Japan,,,saliva,,adult,Digestive Disease,pancreatic cancer
+SRR19117664,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117665,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117666,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117667,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117668,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117669,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117670,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117671,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117672,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117673,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117674,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117675,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117676,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117677,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117678,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117679,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117680,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117681,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117682,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117683,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117684,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117685,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117686,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117687,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117688,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117689,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117690,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117691,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117692,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117693,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117694,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117695,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117696,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117697,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117698,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117699,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117700,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117701,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117702,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117703,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117704,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117705,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117706,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117707,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117708,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117709,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117710,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117711,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117712,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117713,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117714,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117715,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117716,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117717,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117718,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117719,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117720,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117721,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117722,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117723,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117724,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117725,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Female,Japan,,,saliva,,adult,Healthy,control
+SRR19117726,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+SRR19117727,NagataN_2022,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,Male,Japan,,,saliva,,adult,Healthy,control
+ERR7672666,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672494,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672496,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672497,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672498,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672499,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672501,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672502,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672503,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672506,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672511,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672512,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672513,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672515,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672517,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672519,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672520,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672524,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672526,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672528,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672529,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672530,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672531,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672532,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672533,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672534,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672536,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672539,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672540,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672543,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672545,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672546,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672548,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672549,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672550,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672551,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672552,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672555,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672556,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672558,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672559,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672560,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672561,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672562,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672563,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672564,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672571,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672577,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672579,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672580,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672581,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672583,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672586,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672587,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672589,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672590,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672592,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672593,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672594,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672595,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672596,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672597,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672598,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672599,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672601,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672602,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672603,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672605,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672607,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672608,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672611,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672612,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672613,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672614,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672616,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672617,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672619,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672620,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672621,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672622,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672624,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672625,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672627,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672628,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672629,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672630,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672631,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672632,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672633,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672634,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672635,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672636,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672637,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672638,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672639,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672640,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672641,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672642,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672643,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672644,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672645,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672647,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672649,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672650,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672652,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672655,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672657,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672658,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672659,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672660,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672661,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672662,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672663,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672664,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672665,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672667,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672668,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672670,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672672,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672673,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672674,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672675,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672677,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672680,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672681,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672682,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672683,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672684,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672685,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672686,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672687,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672688,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672689,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672690,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672692,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672693,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672694,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672695,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672697,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672699,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672701,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672702,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672703,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672704,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672705,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672706,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672707,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672708,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672710,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672712,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672715,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672716,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672717,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672718,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672719,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672720,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672722,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672723,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672724,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672726,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672728,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672729,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672730,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672731,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672732,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672733,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672735,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672736,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672738,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672739,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672740,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672741,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672742,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672744,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672745,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672746,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672749,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672750,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672752,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672753,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672754,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672755,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672756,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672760,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672761,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672762,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672763,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672764,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672765,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672766,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672768,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672769,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672770,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672771,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672772,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672773,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672774,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672775,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672776,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672778,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672780,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672781,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672782,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672783,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672784,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672785,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672786,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672787,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672788,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672790,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672791,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672792,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672793,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672794,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672796,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672797,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672798,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672800,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672801,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672802,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672803,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672805,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672807,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+ERR7672808,preprint_CastilhosJ_2021,disease,Pharyngeal swab,Oral_proxy,Respiratory Disease,COVID,,,adult,,Germany,,,pharyngeal swab,,adult,Respiratory Disease,covid
+SRR18584977,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,65.0,adult,Male,United States,,,saliva,65.0,adult,Healthy,control
+SRR18585031,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,55.0,adult,Male,United States,,,saliva,55.0,adult,Healthy,control
+SRR18585066,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,61.0,adult,Female,United States,,,saliva,61.0,adult,Healthy,control
+SRR18585067,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,61.0,adult,Female,United States,,,saliva,61.0,adult,Healthy,control
+SRR18585076,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,63.0,adult,Male,United States,,,saliva,63.0,adult,Healthy,control
+SRR18585077,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,63.0,adult,Male,United States,,,saliva,63.0,adult,Healthy,control
+SRR18585080,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,55.0,adult,Male,United States,,,saliva,55.0,adult,Healthy,control
+SRR18585145,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Female,United States,,,saliva,41.0,adult,Healthy,control
+SRR18585163,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Male,United States,,,saliva,41.0,adult,Healthy,control
+SRR18585164,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Male,United States,,,saliva,41.0,adult,Healthy,control
+SRR18585191,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,31.0,adult,Female,United States,,,saliva,31.0,adult,Healthy,control
+SRR18585192,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,31.0,adult,Female,United States,,,saliva,31.0,adult,Healthy,control
+SRR18584978,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,65.0,adult,Male,United States,,,saliva,65.0,adult,Healthy,control
+SRR18584995,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Female,United States,,,saliva,41.0,adult,Healthy,control
+SRR18584996,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Female,United States,,,saliva,41.0,adult,Healthy,control
+SRR18585012,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,44.0,adult,Female,United States,,,saliva,44.0,adult,Healthy,control
+SRR18585013,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,44.0,adult,Female,United States,,,saliva,44.0,adult,Healthy,control
+SRR18585049,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,39.0,adult,Female,United States,,,saliva,39.0,adult,Healthy,control
+SRR18585050,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,39.0,adult,Female,United States,,,saliva,39.0,adult,Healthy,control
+SRR18585103,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,29.0,adult,Female,United States,,,saliva,29.0,adult,Healthy,control
+SRR18585105,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,32.0,adult,Male,United States,,,saliva,32.0,adult,Healthy,control
+SRR18585106,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,32.0,adult,Male,United States,,,saliva,32.0,adult,Healthy,control
+SRR18585124,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,43.0,adult,Male,United States,,,saliva,43.0,adult,Healthy,control
+SRR18585146,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,41.0,adult,Female,United States,,,saliva,41.0,adult,Healthy,control
+SRR18585212,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,United States,,,saliva,20.0,adult,Healthy,control
+SRR18585213,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,United States,,,saliva,20.0,adult,Healthy,control
+SRR18585230,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,26.0,adult,Female,United States,,,saliva,26.0,adult,Healthy,control
+SRR18585231,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,26.0,adult,Female,United States,,,saliva,26.0,adult,Healthy,control
+SRR18585238,ShalonD_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,29.0,adult,Female,United States,,,saliva,29.0,adult,Healthy,control
+SRR15001303,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001304,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001305,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001306,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001307,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15001308,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15001309,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15001310,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15001311,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001312,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001313,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001314,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001315,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001316,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,Crohn'sdisease,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001317,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001318,SunBY_2021,disease,Saliva,Oral_proxy,Oral Disease,Periodontitis,,,adult,,China,,,saliva,,adult,Oral Disease,periodontitis
+SRR15001319,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+SRR15001320,SunBY_2021,healthy,Saliva,Oral_proxy,Healthy,Control,,,adult,,China,,,saliva,,adult,Healthy,control
+CRR766563,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766566,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR766569,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR766574,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR766576,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766582,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766587,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR766591,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR766594,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766596,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,24.0,adult,Female,China,,,saliva,24.0,adult,Healthy,control
+CRR766601,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR766603,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR766609,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR766611,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR766618,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR766621,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,24.0,adult,Female,China,,,saliva,24.0,adult,Healthy,control
+CRR766625,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR766628,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766633,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,39.0,adult,Female,China,,,saliva,39.0,adult,Healthy,control
+CRR766635,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR766641,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR766646,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,25.0,adult,Female,China,,,saliva,25.0,adult,Healthy,control
+CRR766648,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR766652,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766655,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766659,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Male,China,,,saliva,23.0,adult,Healthy,control
+CRR766663,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR766670,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766674,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR766675,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,18.0,adult,Female,China,,,saliva,18.0,adult,Healthy,control
+CRR766681,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Female,China,,,saliva,22.0,adult,Healthy,control
+CRR766684,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766687,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,25.0,adult,Male,China,,,saliva,25.0,adult,Healthy,control
+CRR766694,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,24.0,adult,Female,China,,,saliva,24.0,adult,Healthy,control
+CRR766697,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR766700,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,24.0,adult,Male,China,,,saliva,24.0,adult,Healthy,control
+CRR766703,ZhuJY_2023,disease,Saliva,Oral_proxy,BMI Group,Underweight,,20.0,adult,Female,China,,,saliva,20.0,adult,BMI Group,underweight
+CRR766707,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766713,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR766715,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Male,China,,,saliva,23.0,adult,Healthy,control
+CRR766721,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766725,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766727,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,22.0,adult,Male,China,,,saliva,22.0,adult,Healthy,control
+CRR766730,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,25.0,adult,Female,China,,,saliva,25.0,adult,Healthy,control
+CRR766740,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR766745,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR766750,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR780339,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
+CRR780343,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR780348,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Male,China,,,saliva,23.0,adult,Healthy,control
+CRR780355,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR780358,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Female,China,,,saliva,21.0,adult,Healthy,control
+CRR780367,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,29.0,adult,Female,China,,,saliva,29.0,adult,Healthy,control
+CRR780371,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR780376,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,25.0,adult,Male,China,,,saliva,25.0,adult,Healthy,control
+CRR780383,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR780393,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR780394,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Female,China,,,saliva,21.0,adult,Healthy,control
+CRR780402,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR780406,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR780413,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR780420,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR780425,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Female,China,,,saliva,20.0,adult,Healthy,control
+CRR780431,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR780438,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Male,China,,,saliva,19.0,adult,Healthy,control
+CRR780446,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,23.0,adult,Female,China,,,saliva,23.0,adult,Healthy,control
+CRR780449,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,18.0,adult,Male,China,,,saliva,18.0,adult,Healthy,control
+CRR780456,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,18.0,adult,Female,China,,,saliva,18.0,adult,Healthy,control
+CRR780462,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,18.0,adult,Female,China,,,saliva,18.0,adult,Healthy,control
+CRR780471,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Female,China,,,saliva,21.0,adult,Healthy,control
+CRR780473,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR780478,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,19.0,adult,Female,China,,,saliva,19.0,adult,Healthy,control
+CRR780485,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,21.0,adult,Male,China,,,saliva,21.0,adult,Healthy,control
+CRR780490,ZhuJY_2023,healthy,Saliva,Oral_proxy,Healthy,Control,,20.0,adult,Male,China,,,saliva,20.0,adult,Healthy,control
