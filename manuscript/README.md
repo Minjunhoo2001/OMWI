@@ -15,7 +15,7 @@ export OMWI_ROOT="$PWD"
 
 The data archive contains the modeling matrices at six taxonomic ranks, metadata restricted to fields required for these analyses, frozen training and independent external predictions, repeated 10-fold OOF predictions, and rank-comparison summary. Raw reads are available via the study accession information in the supplementary data. Generated files are not included.
 
-R packages used by the analysis scripts include `data.table`, `glmnet`, `pROC`, `dplyr`, `tidyr`, `tibble`, `stringr`, `ggplot2`, `ggpubr`, `patchwork`, `scales`, `vegan`, `sf`, `rnaturalearth`, and `rnaturalearthdata`. Install additional packages required by each script as indicated in its imports. The original analysis used R 4.4.3. Run each script from `scripts/`.
+R packages used by the analysis scripts include `data.table`, `glmnet`, `pROC`, `dplyr`, `tidyr`, `tibble`, `stringr`, `ggplot2`, `ggpubr`, `patchwork`, `scales`, `vegan`, `sf`, `rnaturalearth`, and `rnaturalearthdata`. Install additional packages required by each script as indicated in its imports. The original analysis used R 4.4.3. Run each script from `manuscript/`.
 
 ## Analysis scripts
 
