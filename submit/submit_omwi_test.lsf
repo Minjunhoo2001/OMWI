@@ -40,8 +40,8 @@ export HOST_INDEX="/share/home/LiaoYing/db/bowtie2/human_ref"
 export MPA_DB="/share/home/HeMinjun/db/metaphlan4"
 export MPA_INDEX="mpa_vJun23_CHOCOPhlAnSGB_202403"
 
-SAMPLE_SHEET="samples.test.tsv"
-OUTDIR="test_results_env"
+SAMPLE_SHEET="example/samples.tsv"
+OUTDIR="test_results_env_run"
 
 # =========================================================
 # 4. Run OMWI pipeline
